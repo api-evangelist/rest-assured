@@ -72,18 +72,20 @@ REST Assured is a Java library for simplifying the testing and validation of RES
 
 Everything profiled for REST Assured is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/rest-assured/](https://apis.io/providers/rest-assured/)** — or go straight to one of the APIs or properties below.
 
-### APIs (1)
+### APIs (2)
 
 - [REST Assured](https://apis.io/apis/rest-assured/rest-assured/) — REST Assured is a Java DSL library for testing and validating RESTful APIs using a fluent, BDD-style syntax with given-when-then patterns. It supports HTTP…
+- [REST Assured API](https://apis.io/apis/rest-assured/rest-assured-api/) — REST Assured API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-22); not the provider's own document.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### JSON Schema (2)
+#### JSON Schema (3)
 
 The data models the API reads and writes.
 
+- [GetLotto5Response](https://apis.io/schemas/rest-assured/rest-assured-get-lotto5-response/)
 - [REST Assured Request Specification](https://apis.io/schemas/rest-assured/rest-assured-request/)
 - [REST Assured Response Specification](https://apis.io/schemas/rest-assured/rest-assured-response/)
 
@@ -91,7 +93,7 @@ The data models the API reads and writes.
 
 Data models expressed in JSON Structure.
 
-- [Rest Assured Request Structure](https://apis.io/json-structure/rest-assured/rest-assured-request-structure/)
+- [REST Assured Request Structure](https://apis.io/json-structure/rest-assured/rest-assured-request-structure/)
 
 #### JSON-LD (1)
 
@@ -109,38 +111,40 @@ The provider's domain terms, defined.
 
 Example requests and responses.
 
-- [Rest Assured Get User Example](https://apis.io/examples/rest-assured/rest-assured-get-user-example/)
-- [Rest Assured Post User Example](https://apis.io/examples/rest-assured/rest-assured-post-user-example/)
+- [REST Assured Get User Example](https://apis.io/examples/rest-assured/rest-assured-get-user-example/)
+- [REST Assured Post User Example](https://apis.io/examples/rest-assured/rest-assured-post-user-example/)
 
-#### Governance rules (1)
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [REST Assured — jsonschema rules](https://apis.io/rules/rest-assured/rest-assured-jsonschema-spectral-rules/)
+- [REST Assured API Rules](https://apis.io/rules/rest-assured/rest-assured-rules/)
 
-#### Security (1)
+#### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Rest Assured Domain Security](https://apis.io/security/rest-assured/rest-assured-domain-security/)
+- [REST Assured Authentication](https://apis.io/security/rest-assured/rest-assured-authentication/)
+- [REST Assured Domain Security](https://apis.io/security/rest-assured/rest-assured-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Rest Assured Plans Pricing](https://apis.io/plans/rest-assured/rest-assured-plans-pricing/)
+- [REST Assured Plans Pricing](https://apis.io/plans/rest-assured/rest-assured-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Rest Assured Rate Limits](https://apis.io/rate-limits/rest-assured/rest-assured-rate-limits/)
+- [REST Assured Rate Limits](https://apis.io/rate-limits/rest-assured/rest-assured-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Rest Assured Finops](https://apis.io/finops/rest-assured/rest-assured-finops/)
+- [REST Assured Finops](https://apis.io/finops/rest-assured/rest-assured-finops/)
 
 ## Where to find this API
 
@@ -148,23 +152,25 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://rest-assured.io)
 - [Documentation](https://rest-assured.io/#docs)
+- [Getting started](https://rest-assured.io/docs/getting-started)
 - [Support](http://groups.google.com/group/rest-assured)
+- [Changelog](https://rest-assured.io/release-notes/)
 - [GitHub](https://github.com/rest-assured)
 
 ## API Evangelist rating
 
-**Kin Score 27.6** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 29.8** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 57.1 |
-| Contract quality | 33.2 |
+| Contract quality | 39.5 |
 | Contract governance | 23.5 |
-| Operational transparency | 36.8 |
+| Operational transparency | 35.7 |
 | Developer ergonomics | 21.4 |
-| Access clarity | 7.9 |
+| Access clarity | 12.8 |
 
-**Agent readiness 1.9** — human-only
+**Agent readiness 1.8** — human-only
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -187,6 +193,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 10.8** — Horizontal (data, software, accessibility, platform)
 
